@@ -397,22 +397,20 @@ img:hover{
     margin:20px 0 50px;
 
   }
-@media (max-width: 768px){
-
-  body{
-    overflow-x:hidden;
-  }
+@media screen and (max-width: 768px){
 
   .navbar{
-    position:static;
+    position:relative;
     flex-direction:column;
+    align-items:center;
     height:auto;
+    padding:10px 0;
   }
 
   .logo{
     width:100%;
-    padding:10px;
     text-align:center;
+    padding:10px;
   }
 
   .links{
@@ -426,26 +424,27 @@ img:hover{
     padding:0;
   }
 
-  li{
+  ul li{
     margin:8px 0;
+    list-style:none;
   }
 
   .home{
     flex-direction:column-reverse;
     align-items:center;
     text-align:center;
-    min-height:auto;
+    padding:20px;
   }
 
   .content{
-    max-width:90%;
-    width:90%;
+    max-width:95%;
+    width:95%;
     margin:20px auto;
     align-items:center;
   }
 
   .content h1{
-    font-size:50px;
+    font-size:48px;
   }
 
   .content h2{
@@ -453,45 +452,57 @@ img:hover{
   }
 
   .content h3{
-    font-size:32px;
+    font-size:30px;
   }
 
   .image img{
     width:220px;
-    margin:20px 0;
+    margin:20px auto;
+    display:block;
   }
 
   .about{
     flex-direction:column;
     align-items:center;
     text-align:center;
-  }
-
-  .abt-content{
-    width:90%;
-    margin:20px auto;
-    font-size:18px;
+    padding:20px;
   }
 
   .abt-image img{
     width:220px;
+    margin:20px auto;
+  }
+
+  .abt-content{
+    width:95%;
+    margin:20px auto;
+    font-size:18px;
   }
 
   .education{
     flex-direction:column;
     align-items:center;
-    gap:20px;
   }
 
   .educard{
     width:85%;
     height:auto;
+    margin:15px 0;
+  }
+
+  .skills{
+    width:100%;
   }
 
   .box{
     width:90%;
     height:auto;
     padding:15px;
+  }
+
+  .project-card{
+    width:90%;
+    margin:15px auto;
   }
 
   .contact-container{
@@ -504,16 +515,15 @@ img:hover{
     width:90%;
   }
 
-  .project-card{
-    width:90%;
-    margin:15px auto;
-  }
-
+  .contact h1,
   .projectheading,
   .educationmain,
-  .skillsheading,
-  .contact h1{
+  .skillsheading{
     font-size:42px;
+  }
+
+  .footer p{
+    font-size:18px;
   }
 }
 
