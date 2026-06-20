@@ -512,10 +512,18 @@ img:hover{
 
   .contact-left,
   .contact-right{
-    width:90%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  .contact-right button{
+    margin-top: 20px;
   }
 
-  .contact h1,
+  .contact h1{
+    text-align: center;
+    font-size: 42px;
+  }
   .projectheading,
   .educationmain,
   .skillsheading{
@@ -524,6 +532,16 @@ img:hover{
 
   .footer p{
     font-size:18px;
+  }
+  .buttons{
+    display:flex;
+    flex-direction: column;
+    align-items: center;
+    gap:15px;
+  }
+  .btn{
+    display: inline-block;
+    margin:0;
   }
 }
 
